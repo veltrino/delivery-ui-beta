@@ -120,7 +120,8 @@ body.presentation-mode #recipient-carousel {
   min-height: 60vh;
   box-sizing: border-box;
   background: #333333;
-  color: white;
+  /* color: white; */
+  color: cyan;
   /* border-radius: 12px; */
   /* padding: 25px 15px; */
   display: flex;
@@ -143,7 +144,7 @@ body.presentation-mode #recipient-carousel {
 }
 
 #carousel-slide-entrance-floor div {
-  font-size: 120px;
+  font-size: 115px;
 }
 
 .carousel-slide h2 {
