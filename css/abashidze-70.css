@@ -139,12 +139,16 @@ body.presentation-mode #recipient-carousel {
 }
 
 #carousel-slide-entrance-floor h2 {
-  font-size: 120px;
+  font-size: 125px;
   margin: 0;
 }
 
+#carousel-slide-entrance-floor h2#sart {
+  font-size: 105px;
+}
+
 #carousel-slide-entrance-floor div {
-  font-size: 115px;
+  font-size: 140px;
 }
 
 .carousel-slide h2 {

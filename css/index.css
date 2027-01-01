@@ -2,20 +2,28 @@
 wolt dark: #15173E
 wolt light: #00BCE1
 */
+body {
+  background-color: #222;
+}
 
 .order-input-container {
   padding: 0 5px;
+}
+.order-input-container .suggestions {
+  color: white;
 }
 
 #order-input {
   width: 80%;
   padding: 4px 8px;
   font-size: 12px;
-  border: 1px solid #f5f5f5;
+  border: 1px solid #00bce1;
   border-radius: 8px;
+  /* border: none; */
   outline: none;
-  background: #fff;
+  background: inherit;
   transition: border-color 0.2s ease;
+  opacity: 0.15;
 }
 
 #order-input:focus {
@@ -31,7 +39,8 @@ wolt light: #00BCE1
 .selected-order-container .wolt-text {
   font-size: 60px;
   font-weight: bold;
-  color: #00bce1;
+  /* color: #00bce1; */
+  color: white;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -56,10 +65,10 @@ wolt light: #00BCE1
   justify-content: center;
   font-weight: 800;
   line-height: 0.8;
-
+  color: #00bce1;
   /* font-size: clamp(230px, 31vh, 520px); */
-  /* font-size: clamp(240px, 32vh, 540px); */
-  font-size: clamp(250px, 33vh, 560px);
+  font-size: clamp(240px, 32vh, 540px);
+  /* font-size: clamp(250px, 33vh, 560px); */
   /* font-size: clamp(260px, 34vh, 580px); */
   /* font-size: clamp(270px, 35vh, 600px); */
   /* font-size: clamp(280px, 36vh, 620px); */
@@ -84,4 +93,5 @@ font-size: clamp(90px, 12vh, 200px); */
   cursor: pointer;
   position: absolute;
   bottom: 23.2px;
+  opacity: 0.05;
 }
