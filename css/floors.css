@@ -29,8 +29,8 @@
 #floor-display {
   /* font-size: clamp(150px, 35vh, 400px); */
   /* font-size: clamp(170px, 40vh, 450px); */
-  /* font-size: clamp(180px, 41vh, 460px); */
-  font-size: clamp(190px, 42vh, 470px);
+  font-size: clamp(185px, 41vh, 460px);
+  /* font-size: clamp(190px, 42vh, 470px); */
   /* font-size: clamp(200px, 43vh, 480px); */
   /* margin-top: 30px; */
   font-weight: 800;
@@ -42,11 +42,11 @@
 }
 
 #floors-container .floor-word {
-  font-size: 90px;
+  font-size: 85px;
 }
 
 #floors-container .floor-display {
-  font-size: clamp(180px, 41vh, 460px);
+  /* font-size: clamp(180px, 41vh, 460px); */
 }
 
 /* ==================================
