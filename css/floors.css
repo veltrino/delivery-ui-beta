@@ -1,0 +1,219 @@
+/* Floors container */
+
+.floors-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* gap: 20px; */
+  padding: 0 20px;
+}
+
+#floor-select {
+  padding: 8px;
+  font-size: 20px;
+  border: 1px solid #f8f9fa;
+  color: #fafafa;
+  outline: none;
+  border-radius: 8px;
+}
+
+#floor-select option {
+  color: initial;
+}
+
+.floor-word {
+  font-weight: 800;
+  font-size: 100px;
+}
+
+#floor-display {
+  /* font-size: clamp(150px, 35vh, 400px); */
+  /* font-size: clamp(170px, 40vh, 450px); */
+  /* font-size: clamp(180px, 41vh, 460px); */
+  font-size: clamp(190px, 42vh, 470px);
+  /* font-size: clamp(200px, 43vh, 480px); */
+  /* margin-top: 30px; */
+  font-weight: 800;
+  line-height: 1;
+}
+
+#floors-container {
+  /* background-color: orange; */
+}
+
+#floors-container .floor-word {
+  font-size: 90px;
+}
+
+#floors-container .floor-display {
+  font-size: clamp(180px, 41vh, 460px);
+}
+
+/* ==================================
+   Additional information drawer
+================================== */
+
+/* Drawer toggle button */
+
+.info-toggle {
+  position: fixed;
+  bottom: 23.2px;
+  right: 5px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  background: #f5f5f5;
+  border: 1px solid #f5f5f5;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.when-expanded {
+  border-color: #282828;
+  background-color: #222;
+}
+
+.info-toggle span {
+  width: 18px;
+  height: 2px;
+  background: #f5f5f5;
+  border-radius: 2px;
+}
+
+.when-expanded span {
+  background: #282828;
+}
+
+/* Drawer panel */
+
+.info-drawer {
+  position: fixed;
+  bottom: 23.2px;
+  right: -1px;
+  width: 100%;
+  /* height: 15vh; */
+  /* padding: 80px 20px 20px; */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #222;
+  border-left: 1px solid #444;
+  z-index: 1000;
+  opacity: 1;
+  pointer-events: none;
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+}
+
+/* Open drawer */
+
+.info-drawer.active {
+  pointer-events: auto;
+  transform: translateX(0);
+}
+
+/* ==================================
+   Custom word selector
+================================== */
+
+.custom-select {
+  position: relative;
+  width: 100%;
+  font-family: sans-serif;
+}
+
+/* Selected value button */
+
+.select-trigger {
+  width: 100%;
+  min-height: 90px;
+  padding: 18px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* gap: 15px; */
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  color: cyan;
+  font-size: 80px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.select-trigger .select-arrow {
+  opacity: 0.03;
+  color: white;
+  position: absolute;
+  left: 0;
+  bottom: -20px;
+}
+
+.selected-label {
+  text-align: center;
+}
+.selected-label.long-word {
+  font-size: 65px;
+}
+
+.select-arrow {
+  font-size: 35px;
+  color: cyan;
+}
+
+/* Dropdown options */
+
+.select-menu {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  width: 100%;
+  max-height: 60vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  background: #222;
+  border: 1px solid #444;
+  border-radius: 8px;
+  z-index: 1002;
+}
+
+.select-menu button {
+  width: 100%;
+  padding: 12px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+  background: transparent;
+  border: none;
+  color: cyan;
+  font-family: inherit;
+  font-size: 55px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+}
+
+.select-menu button:hover,
+.select-menu button:active {
+  background: #333;
+}
+
+.select-menu button[aria-selected="true"] {
+  background: #292929;
+}
+
+/* Hide native select and closed menu */
+
+#word-select[hidden],
+.select-menu[hidden] {
+  display: none;
+}

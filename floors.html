@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Floors</title>
+    <link rel="stylesheet" href="./css/common.css" />
+    <link rel="stylesheet" href="./css/floors.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="hamburger" id="hamburger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </div>
+    </header>
+
+    <!-- Main navigation drawer -->
+    <aside id="navDrawer" class="nav-drawer">
+      <nav>
+        <ul class="nav-links">
+          <li>
+            <a href="./index.html">Home</a>
+          </li>
+          <li>
+            <a href="./abashidze-70.html">70</a>
+          </li>
+          <li>
+            <a href="./floors.html">floors</a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Floor display -->
+    <div class="floors-container">
+      <select id="floor-select">
+        <option value="">Select floor</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+      </select>
+
+      <div class="floor-word">სართ.</div>
+      <div id="floor-display"></div>
+    </div>
+
+    <!-- Additional information toggle -->
+    <button
+      type="button"
+      id="info-toggle"
+      class="info-toggle"
+      aria-label="Additional information"
+      aria-expanded="false"
+      aria-controls="info-drawer"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- Independent additional information drawer -->
+    <div id="info-drawer" class="info-drawer">
+      <div class="custom-select" id="custom-select">
+        <button
+          type="button"
+          class="select-trigger"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+        >
+          <span class="selected-label">...</span>
+          <span class="select-arrow">⌃</span>
+        </button>
+
+        <div class="select-menu" role="listbox" hidden>
+          <button
+            type="button"
+            role="option"
+            data-index="0"
+            aria-selected="true"
+          >
+            ...
+          </button>
+
+          <button
+            type="button"
+            role="option"
+            data-index="1"
+            aria-selected="false"
+          >
+            Terminal
+          </button>
+
+          <button
+            type="button"
+            role="option"
+            data-index="2"
+            aria-selected="false"
+          >
+            Zion
+          </button>
+
+          <button
+            type="button"
+            role="option"
+            data-index="3"
+            aria-selected="false"
+          >
+            <span>PASHA</span>
+            <span>Bank</span>
+          </button>
+
+          <button
+            type="button"
+            role="option"
+            data-index="4"
+            aria-selected="false"
+          >
+            Viza
+          </button>
+          <button
+            type="button"
+            role="option"
+            data-index="5"
+            aria-selected="false"
+          >
+            CJ ICM Logistics
+          </button>
+        </div>
+
+        <!-- Original select preserved for floors.js -->
+        <select id="word-select" hidden>
+          <option value="">...</option>
+          <option value="სართ.">Terminal</option>
+          <option value="სართული">Zion</option>
+          <option value="სართულზე">PASHA Bank</option>
+          <option value="სართულზე">Viza</option>
+          <option value="სართულზე">CJ ICM Logistics</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2027</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./js/common.js"></script>
+    <script src="./js/floors.js"></script>
+    <script src="./js/custom-select.js"></script>
+  </body>
+</html>
