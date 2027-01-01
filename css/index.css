@@ -85,6 +85,10 @@ body {
 font-size: clamp(90px, 12vh, 200px); */
 }
 
+.selected-order span {
+  -webkit-text-stroke: 3px white;
+}
+
 #clear-order {
   background: transparent;
   /* background-color: orange; */
