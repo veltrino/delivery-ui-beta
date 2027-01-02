@@ -68,7 +68,7 @@ body {
   color: #00bce1;
   /* margin-top: 20px; */
   position: relative;
-  top: 10px;
+  top: 20px;
   /* font-size: clamp(230px, 31vh, 520px); */
   font-size: clamp(240px, 32vh, 540px);
   /* font-size: clamp(250px, 33vh, 560px); */
